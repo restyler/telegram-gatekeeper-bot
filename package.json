@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "dotenv": "^16.3.1",
+    "dotenv": "^16.4.5",
     "knex": "^3.0.1",
     "mysql2": "^3.6.5",
     "node-telegram-bot-api": "^0.64.0"
